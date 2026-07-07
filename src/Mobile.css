@@ -1,0 +1,116 @@
+/* Mobile Specific Adjustments for Hero Section */
+@media (min-width: 769px) {
+  .hide-on-desktop {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .hide-on-mobile {
+    display: none !important;
+  }
+
+  .about-grid {
+    display: flex !important;
+    flex-direction: column;
+    gap: 1.5rem !important;
+  }
+  .logo-text h1 {
+    font-size: 1rem;
+  }
+  .about-title {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+  }
+  .about-desc {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+  }
+  .section-padding {
+    padding: 50px 0 !important;
+  }
+  .hero-main-title {
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+  .hero-desc {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.8rem;
+  }
+  .hero-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+  }
+
+  /* Stats Section Mobile */
+  .stats-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 0.8rem !important;
+    padding: 0 1rem;
+  }
+  .stat-item {
+    padding: 1rem 0.5rem !important;
+  }
+  .stat-value {
+    font-size: 1.4rem !important;
+  }
+  .stat-label {
+    font-size: 0.7rem !important;
+  }
+  .stat-icon-wrapper {
+    width: 40px !important;
+    height: 40px !important;
+  }
+}
+
+@media (min-width: 769px) {
+  .hero-buttons {
+    margin-top: 2rem;
+  }
+  .hero-btn {
+    padding: 12px 24px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .profile-left {
+    padding-right: 0;
+    text-align: center;
+  }
+  .profile-stats {
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+  }
+  .edge-container {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .edge-left {
+    text-align: center;
+  }
+  .edge-features-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .profile-images-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
