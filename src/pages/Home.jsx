@@ -204,7 +204,7 @@ const Home = () => {
       </section>
 
       {/* The Profile Section (Replacing old About Us) */}
-      <section className="profile-section">
+      <section id="about" className="profile-section">
         <div className="container">
           <div className="profile-grid">
             
@@ -251,7 +251,7 @@ const Home = () => {
       </section>
 
       {/* Dark Services Section */}
-      <section className="dark-services-section">
+      <section id="services" className="dark-services-section">
         <div className="container">
           <h2 className="dark-services-title" style={{ marginTop: '1rem' }}>Our Services</h2>
           
